@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ToDo/static/css/main.f855e6bc.css",
+    "main.js": "/ToDo/static/js/main.02d1e6ee.js",
+    "static/js/453.4b5cb157.chunk.js": "/ToDo/static/js/453.4b5cb157.chunk.js",
+    "index.html": "/ToDo/index.html",
+    "main.f855e6bc.css.map": "/ToDo/static/css/main.f855e6bc.css.map",
+    "main.02d1e6ee.js.map": "/ToDo/static/js/main.02d1e6ee.js.map",
+    "453.4b5cb157.chunk.js.map": "/ToDo/static/js/453.4b5cb157.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.02d1e6ee.js"
+  ]
+}
